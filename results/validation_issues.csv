@@ -1,0 +1,92 @@
+record_id,field,issue,value
+CS_1335,cement_kg_m3,outside screening range 100-700 kg/m3,89.0
+CS_0244,binder_kg_m3,outside screening range 200-800 kg/m3,180.0
+CS_0245,binder_kg_m3,outside screening range 200-800 kg/m3,180.0
+CS_0246,binder_kg_m3,outside screening range 200-800 kg/m3,180.0
+CS_0247,binder_kg_m3,outside screening range 200-800 kg/m3,180.0
+CS_0248,binder_kg_m3,outside screening range 200-800 kg/m3,180.0
+CS_0249,binder_kg_m3,outside screening range 200-800 kg/m3,180.0
+CS_0250,binder_kg_m3,outside screening range 200-800 kg/m3,180.0
+CS_0251,binder_kg_m3,outside screening range 200-800 kg/m3,180.0
+CS_0252,binder_kg_m3,outside screening range 200-800 kg/m3,180.0
+CS_0200,water_binder_ratio,outside screening range 0.2-0.9 -,0.19316493313521546
+CS_0201,water_binder_ratio,outside screening range 0.2-0.9 -,0.19316493313521546
+CS_0202,water_binder_ratio,outside screening range 0.2-0.9 -,0.19316493313521546
+CS_0244,water_binder_ratio,outside screening range 0.2-0.9 -,1.0
+CS_0245,water_binder_ratio,outside screening range 0.2-0.9 -,1.0
+CS_0246,water_binder_ratio,outside screening range 0.2-0.9 -,1.0
+CS_0247,water_binder_ratio,outside screening range 0.2-0.9 -,1.0
+CS_0248,water_binder_ratio,outside screening range 0.2-0.9 -,1.0
+CS_0249,water_binder_ratio,outside screening range 0.2-0.9 -,1.0
+CS_0250,water_binder_ratio,outside screening range 0.2-0.9 -,1.0
+CS_0251,water_binder_ratio,outside screening range 0.2-0.9 -,1.0
+CS_0252,water_binder_ratio,outside screening range 0.2-0.9 -,1.0
+CS_0059,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1902.0
+CS_0398,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1933.0
+CS_0399,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1924.0
+CS_0571,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1912.0
+CS_0918,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1987.26
+CS_0919,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1978.0
+CS_0920,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1989.825
+CS_0921,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1973.325
+CS_0922,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1971.06
+CS_0923,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1962.0
+CS_0924,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1950.0
+CS_0925,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1959.12
+CS_0926,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,1960.15
+CS_1110,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2745.16
+CS_1111,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2727.3599999999997
+CS_1112,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2727.16
+CS_1113,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2780.2
+CS_1114,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2780.2
+CS_1115,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2780.2
+CS_1221,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2862.0
+CS_1222,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2870.85
+CS_1223,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2881.75
+CS_1224,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2894.9
+CS_1225,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2914.65
+CS_1226,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2927.8
+CS_1227,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2851.0
+CS_1228,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2859.85
+CS_1229,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2870.75
+CS_1230,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2883.9
+CS_1231,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2903.65
+CS_1232,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2916.8
+CS_1233,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2839.0
+CS_1234,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2847.85
+CS_1235,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2858.75
+CS_1236,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2871.9
+CS_1237,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2891.65
+CS_1238,fresh_density_kg_m3,outside screening range 2000-2700 kg/m3,2904.8
+CS_1006,<record>,exact duplicate of an earlier record,
+CS_1007,<record>,exact duplicate of an earlier record,
+CS_1008,<record>,exact duplicate of an earlier record,
+CS_1009,<record>,exact duplicate of an earlier record,
+CS_1010,<record>,exact duplicate of an earlier record,
+CS_1011,<record>,exact duplicate of an earlier record,
+CS_1012,<record>,exact duplicate of an earlier record,
+CS_1014,<record>,exact duplicate of an earlier record,
+CS_1015,<record>,exact duplicate of an earlier record,
+CS_1016,<record>,exact duplicate of an earlier record,
+CS_1017,<record>,exact duplicate of an earlier record,
+CS_1018,<record>,exact duplicate of an earlier record,
+CS_1019,<record>,exact duplicate of an earlier record,
+CS_1020,<record>,exact duplicate of an earlier record,
+CS_1021,<record>,exact duplicate of an earlier record,
+CS_1023,<record>,exact duplicate of an earlier record,
+CS_1024,<record>,exact duplicate of an earlier record,
+CS_1026,<record>,exact duplicate of an earlier record,
+CS_1027,<record>,exact duplicate of an earlier record,
+CS_1028,<record>,exact duplicate of an earlier record,
+CS_1029,<record>,exact duplicate of an earlier record,
+CS_1030,<record>,exact duplicate of an earlier record,
+CS_1031,<record>,exact duplicate of an earlier record,
+CS_1032,<record>,exact duplicate of an earlier record,
+CS_1033,<record>,exact duplicate of an earlier record,
+CS_1034,<record>,exact duplicate of an earlier record,
+CS_1035,<record>,exact duplicate of an earlier record,
+CS_1416,<record>,exact duplicate of an earlier record,
+CS_1417,<record>,exact duplicate of an earlier record,
+CS_1418,<record>,exact duplicate of an earlier record,
+CS_1419,<record>,exact duplicate of an earlier record,
+CS_1420,<record>,exact duplicate of an earlier record,

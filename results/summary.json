@@ -1,0 +1,45 @@
+{
+  "records": 1736,
+  "sources": 116,
+  "records_with_issues": 82,
+  "records_clean": 1654,
+  "issues_by_type": {
+    "fresh_density_kg_m3: outside screening range 2000-2700 kg/m3": 37,
+    "<record>: exact duplicate of an earlier record": 32,
+    "water_binder_ratio: outside screening range 0.2-0.9 -": 12,
+    "binder_kg_m3: outside screening range 200-800 kg/m3": 9,
+    "cement_kg_m3: outside screening range 100-700 kg/m3": 1
+  },
+  "strength_by_replacement_ratio": {
+    "0": {
+      "n": 248,
+      "mean_mpa": 42.82,
+      "std_mpa": 13.49
+    },
+    "1-25": {
+      "n": 109,
+      "mean_mpa": 42.93,
+      "std_mpa": 12.34
+    },
+    "26-50": {
+      "n": 499,
+      "mean_mpa": 38.79,
+      "std_mpa": 11.6
+    },
+    "51-75": {
+      "n": 255,
+      "mean_mpa": 39.96,
+      "std_mpa": 12.21
+    },
+    "76-99": {
+      "n": 81,
+      "mean_mpa": 44.95,
+      "std_mpa": 11.63
+    },
+    "100": {
+      "n": 544,
+      "mean_mpa": 37.67,
+      "std_mpa": 11.4
+    }
+  }
+}
